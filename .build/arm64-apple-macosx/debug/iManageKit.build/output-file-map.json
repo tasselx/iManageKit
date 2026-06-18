@@ -1,0 +1,208 @@
+{
+  "": {
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/primary.swiftdeps"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Models/CommandResult.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandResult.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandResult.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandResult~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandResult.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandResult.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Models/IOSDevice.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/IOSDevice.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/IOSDevice.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/IOSDevice~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/IOSDevice.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/IOSDevice.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Models/InstalledApp.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledApp.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledApp.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledApp.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledApp.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Models/ToolDependency.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Services/AppManagementService.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Services/DependencyService.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyService.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyService.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyService.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyService.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Services/DeviceService.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceService.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceService.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceService.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceService.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Services/LogService.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogService.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogService.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogService.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogService.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Services/PairingService.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PairingService.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PairingService.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PairingService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PairingService.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PairingService.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Services/ShellService.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ShellService.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ShellService.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ShellService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ShellService.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ShellService.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Utilities/CommandParser.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandParser.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandParser.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandParser~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandParser.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/CommandParser.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Utilities/ErrorPresenter.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ErrorPresenter.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ErrorPresenter.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ErrorPresenter~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ErrorPresenter.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ErrorPresenter.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Utilities/PlistParser.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PlistParser.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PlistParser.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PlistParser~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PlistParser.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/PlistParser.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Utilities/ToolPath.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolPath.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolPath.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolPath~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolPath.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolPath.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/ViewModels/DependencyViewModel.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyViewModel.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyViewModel.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyViewModel.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyViewModel.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/ViewModels/DeviceInfoViewModel.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceInfoViewModel.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceInfoViewModel.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceInfoViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceInfoViewModel.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceInfoViewModel.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/ViewModels/DeviceListViewModel.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceListViewModel.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceListViewModel.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceListViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceListViewModel.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceListViewModel.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/ViewModels/InstalledAppsViewModel.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledAppsViewModel.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledAppsViewModel.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledAppsViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledAppsViewModel.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledAppsViewModel.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/ViewModels/LogStreamViewModel.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogStreamViewModel.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogStreamViewModel.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogStreamViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogStreamViewModel.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogStreamViewModel.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/AppManagementView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/DependencyCheckView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyCheckView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyCheckView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyCheckView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyCheckView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyCheckView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/DeviceOverviewView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceOverviewView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceOverviewView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceOverviewView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceOverviewView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceOverviewView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/DiagnosticsView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DiagnosticsView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DiagnosticsView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DiagnosticsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DiagnosticsView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DiagnosticsView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/FileAccessView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/FileAccessView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/FileAccessView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/FileAccessView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/FileAccessView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/FileAccessView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/LogConsoleView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogConsoleView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogConsoleView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogConsoleView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogConsoleView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/LogConsoleView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/RootView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/RootView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/RootView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/RootView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/RootView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/RootView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/SettingsView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SettingsView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SettingsView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/Views/SidebarView.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SidebarView.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SidebarView.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SidebarView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SidebarView.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/SidebarView.dia"
+  },
+  "/Users/tassel/Downloads/iManageKit/Sources/iManageKitApp.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/iManageKitApp.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/iManageKitApp.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/iManageKitApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/iManageKitApp.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/iManageKitApp.dia"
+  }
+}
