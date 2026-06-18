@@ -169,8 +169,16 @@ struct AppRow: View {
     let app: InstalledApp
     var onUninstall: () -> Void
     
+    private var iconColor: Color {
+        let colors: [Color] = [.blue, .green, .orange, .purple, .pink, .red, .teal, .cyan]
+        let hash = app.bundleId.hashValue
+        return colors[abs(hash) % colors.count]
+    }
+    
     var body: some View {
-        HStack {
+        HStack(spacing: 12) {
+            AppIconView(iconData: app.iconData, initial: app.iconInitial, color: iconColor, isSystemApp: app.isSystemApp)
+            
             VStack(alignment: .leading, spacing: 4) {
                 Text(app.appDisplayName)
                     .font(.headline)
@@ -205,6 +213,59 @@ struct AppRow: View {
             .help("卸载此 App")
         }
         .padding(.vertical, 4)
+    }
+}
+
+struct AppIconView: View {
+    let iconData: Data?
+    let initial: String
+    let color: Color
+    var isSystemApp: Bool = false
+    
+    var body: some View {
+        Group {
+            if let iconData = iconData, let nsImage = NSImage(data: iconData) {
+                Image(nsImage: nsImage)
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+            } else if isSystemApp {
+                systemAppIcon
+            } else {
+                defaultAppIcon
+            }
+        }
+        .frame(width: 44, height: 44)
+        .clipShape(RoundedRectangle(cornerRadius: 10))
+    }
+    
+    private var defaultAppIcon: some View {
+        ZStack {
+            RoundedRectangle(cornerRadius: 10)
+                .fill(LinearGradient(
+                    colors: [color.opacity(0.8), color],
+                    startPoint: .topLeading,
+                    endPoint: .bottomTrailing
+                ))
+            
+            Image(systemName: "app.fill")
+                .font(.system(size: 22))
+                .foregroundColor(.white.opacity(0.9))
+        }
+    }
+    
+    private var systemAppIcon: some View {
+        ZStack {
+            RoundedRectangle(cornerRadius: 10)
+                .fill(LinearGradient(
+                    colors: [.gray.opacity(0.6), .gray.opacity(0.8)],
+                    startPoint: .topLeading,
+                    endPoint: .bottomTrailing
+                ))
+            
+            Image(systemName: "gear.circle.fill")
+                .font(.system(size: 22))
+                .foregroundColor(.white.opacity(0.9))
+        }
     }
 }
 

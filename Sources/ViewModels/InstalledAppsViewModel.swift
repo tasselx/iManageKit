@@ -11,6 +11,7 @@ class InstalledAppsViewModel: ObservableObject {
     @Published var showSystemApps = false
     
     private let appService = AppManagementService.shared
+    private let iconService = AppIconService.shared
     
     func loadApps(udid: String) async {
         isLoading = true
@@ -19,6 +20,10 @@ class InstalledAppsViewModel: ObservableObject {
         do {
             apps = try await appService.listInstalledApps(udid: udid)
             filterApps()
+            
+            Task {
+                await loadIcons()
+            }
         } catch let appError as AppError {
             error = appError
         } catch {
@@ -44,6 +49,17 @@ class InstalledAppsViewModel: ObservableObject {
         }
         
         filteredApps = result
+    }
+    
+    func loadIcons() async {
+        for i in 0..<apps.count {
+            guard apps[i].iconData == nil else { continue }
+            
+            if let iconData = await iconService.fetchAppIcon(bundleId: apps[i].bundleId) {
+                apps[i].iconData = iconData
+                filterApps()
+            }
+        }
     }
     
     func installApp(udid: String, ipaPath: String) async -> Bool {

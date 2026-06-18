@@ -30,6 +30,13 @@
     "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.swiftdeps",
     "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.dia"
   },
+  "/Users/tassel/Downloads/iManageKit/Sources/Services/AppIconService.swift": {
+    "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.d",
+    "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.swift.o",
+    "swiftmodule": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.swiftdeps",
+    "diagnostics": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.dia"
+  },
   "/Users/tassel/Downloads/iManageKit/Sources/Services/AppManagementService.swift": {
     "dependencies": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService.d",
     "object": "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService.swift.o",

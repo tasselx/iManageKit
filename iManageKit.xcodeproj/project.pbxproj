@@ -37,6 +37,7 @@
 		E36DCC31395C24A9FBC7CDA6 /* InstalledAppsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AA4A8F827D1802CD1EC12DA /* InstalledAppsViewModel.swift */; };
 		E44E0AC694C7B3B3CCFE6BC8 /* PlistParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0028C2D63456A4D497A12684 /* PlistParser.swift */; };
 		F1B3AC590EFC29B38D49C942 /* DeviceInfoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD46A2F354AEA5DC13AA9308 /* DeviceInfoViewModel.swift */; };
+		F5308574E3010A6CE9FF51C7 /* AppIconService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BA2DC76A6CD31E6ECA6DA0F /* AppIconService.swift */; };
 		FC187A46A6CA314EE8F863CB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5AF6E81423665EA86E4A9B2A /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -57,6 +58,7 @@
 		0B442C849EFB8175E9A75E3A /* CommandResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandResult.swift; sourceTree = "<group>"; };
 		0E4237DB35E8AB4FFFC73BF5 /* DependencyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyViewModel.swift; sourceTree = "<group>"; };
 		186BC44182F718F6C6B5218C /* AppManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppManagementView.swift; sourceTree = "<group>"; };
+		1BA2DC76A6CD31E6ECA6DA0F /* AppIconService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconService.swift; sourceTree = "<group>"; };
 		1CA9F6F6A1D36742D1B37F89 /* iManageKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iManageKitTests.swift; sourceTree = "<group>"; };
 		24363F1A42720C085514E5F6 /* FileAccessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileAccessView.swift; sourceTree = "<group>"; };
 		326DF55685E84971A7F2A4D3 /* InstalledApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstalledApp.swift; sourceTree = "<group>"; };
@@ -123,6 +125,7 @@
 		1913DEAC45C619545042F6A0 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				1BA2DC76A6CD31E6ECA6DA0F /* AppIconService.swift */,
 				DF3B3964D967B18C6995B290 /* AppManagementService.swift */,
 				7943BBCFA4D73CBAEDDB26A4 /* DependencyService.swift */,
 				6B88FD7011AA6DB5D2A7115C /* DeviceService.swift */,
@@ -292,6 +295,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F5308574E3010A6CE9FF51C7 /* AppIconService.swift in Sources */,
 				66514AF79FBF86DDF023E066 /* AppManagementService.swift in Sources */,
 				16D9D8710294BE1AF74D76E1 /* AppManagementView.swift in Sources */,
 				2AD3CE76F365691835B5C86F /* CommandParser.swift in Sources */,

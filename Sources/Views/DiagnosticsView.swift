@@ -157,13 +157,14 @@ struct DiagnosticsView: View {
             let toolPath = try await ToolPath.resolve("idevicediagnostics")
             let result = try await ShellService.shared.run(
                 executable: toolPath,
-                arguments: ["-u", udid, "diagnostics"]
+                arguments: ["-u", udid, "diagnostics", "All"],
+                timeout: 15
             )
             
             if result.isSuccess {
-                diagnosticsInfo = CommandParser.parseDiagnostics(result.stdout)
+                diagnosticsInfo = parseDiagnosticsPlist(result.stdout)
             } else {
-                error = .commandFailed(result.stderr)
+                error = .commandFailed(result.stderr.isEmpty ? "诊断命令执行超时或设备不支持" : result.stderr)
             }
         } catch let appError as AppError {
             error = appError
@@ -172,6 +173,36 @@ struct DiagnosticsView: View {
         }
         
         isLoading = false
+    }
+    
+    private func parseDiagnosticsPlist(_ xml: String) -> [String: String] {
+        var result: [String: String] = [:]
+        
+        guard let data = xml.data(using: .utf8),
+              let plist = try? PropertyListSerialization.propertyList(from: data, format: nil) as? [String: Any] else {
+            return result
+        }
+        
+        for (key, value) in plist {
+            if let dict = value as? [String: Any] {
+                let status = dict["Status"] as? String ?? "Unknown"
+                result[key] = status
+                
+                if key == "GasGauge" {
+                    if let cycleCount = dict["CycleCount"] as? Int {
+                        result["电池循环次数"] = "\(cycleCount)"
+                    }
+                    if let designCapacity = dict["DesignCapacity"] as? Int {
+                        result["设计容量"] = "\(designCapacity) mAh"
+                    }
+                    if let fullChargeCapacity = dict["FullChargeCapacity"] as? Int {
+                        result["满充容量"] = "\(fullChargeCapacity)%"
+                    }
+                }
+            }
+        }
+        
+        return result
     }
     
     private func restartDevice(udid: String) async {

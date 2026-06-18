@@ -2,6 +2,7 @@
 /Users/tassel/Downloads/iManageKit/Sources/Models/IOSDevice.swift
 /Users/tassel/Downloads/iManageKit/Sources/Models/InstalledApp.swift
 /Users/tassel/Downloads/iManageKit/Sources/Models/ToolDependency.swift
+/Users/tassel/Downloads/iManageKit/Sources/Services/AppIconService.swift
 /Users/tassel/Downloads/iManageKit/Sources/Services/AppManagementService.swift
 /Users/tassel/Downloads/iManageKit/Sources/Services/DependencyService.swift
 /Users/tassel/Downloads/iManageKit/Sources/Services/DeviceService.swift

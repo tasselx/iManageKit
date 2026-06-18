@@ -44,6 +44,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/tassel/Downloads/iManageKit/Sources/Services/AppIconService.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/tassel/Downloads/iManageKit/Sources/Services/AppManagementService.swift"
         },
         {
@@ -159,6 +163,7 @@
         "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/IOSDevice.swift.o",
         "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/InstalledApp.swift.o",
         "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.swift.o",
+        "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.swift.o",
         "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppManagementService.swift.o",
         "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DependencyService.swift.o",
         "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/DeviceService.swift.o",
@@ -251,6 +256,10 @@
         {
           "kind" : "file",
           "name" : "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/ToolDependency.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.swift.o"
         },
         {
           "kind" : "file",
@@ -363,6 +372,7 @@
         "/Users/tassel/Downloads/iManageKit/Sources/Models/IOSDevice.swift",
         "/Users/tassel/Downloads/iManageKit/Sources/Models/InstalledApp.swift",
         "/Users/tassel/Downloads/iManageKit/Sources/Models/ToolDependency.swift",
+        "/Users/tassel/Downloads/iManageKit/Sources/Services/AppIconService.swift",
         "/Users/tassel/Downloads/iManageKit/Sources/Services/AppManagementService.swift",
         "/Users/tassel/Downloads/iManageKit/Sources/Services/DependencyService.swift",
         "/Users/tassel/Downloads/iManageKit/Sources/Services/DeviceService.swift",
@@ -597,6 +607,7 @@
       "/Users/tassel/Downloads/iManageKit/Sources/Models/IOSDevice.swift",
       "/Users/tassel/Downloads/iManageKit/Sources/Models/InstalledApp.swift",
       "/Users/tassel/Downloads/iManageKit/Sources/Models/ToolDependency.swift",
+      "/Users/tassel/Downloads/iManageKit/Sources/Services/AppIconService.swift",
       "/Users/tassel/Downloads/iManageKit/Sources/Services/AppManagementService.swift",
       "/Users/tassel/Downloads/iManageKit/Sources/Services/DependencyService.swift",
       "/Users/tassel/Downloads/iManageKit/Sources/Services/DeviceService.swift",
@@ -867,6 +878,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/tassel/Downloads/iManageKit/Sources/Services/AppIconService.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/tassel/Downloads/iManageKit/Sources/Services/AppManagementService.swift"
         },
         {
@@ -974,6 +989,10 @@
         {
           "kind" : "virtual",
           "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.swift.o"
         },
         {
           "kind" : "file",
@@ -1114,6 +1133,10 @@
         {
           "kind" : "virtual",
           "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tassel/Downloads/iManageKit/.build/arm64-apple-macosx/debug/iManageKit.build/AppIconService.swift.o"
         },
         {
           "kind" : "file",
